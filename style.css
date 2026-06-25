@@ -1,0 +1,83 @@
+/* تأثيرات دخول الصفحات (Page View Transitions) */
+.view-animate-entry {
+    animation: viewFadeIn 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes viewFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* سحب وإفلات الكروت للـ Kanban */
+.task-card-dragging {
+    opacity: 0.4 !important;
+    transform: scale(0.96);
+    border: 2px dashed #4f46e5 !important;
+}
+
+.column-drag-over {
+    background-color: #cbd5e1/50 !important;
+    border: 2px dashed #4f46e5 !important;
+}
+
+/* تخصيص المسارات الخاصة بأشرطة التمرير لتبدو كتطبيقات سطح المكتب */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+}
+/* منع أي تسريب عرضي على مستوى الشاشات */
+html, body {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    touch-action: pan-y;
+    -webkit-overflow-scrolling: touch;
+}
+
+/* تأثيرات الانتقال السلس للصفحات */
+.view-animate-entry {
+    animation: viewFadeIn 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes viewFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(6px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* تحسين السحب والإفلات وتخصيص السكرول بار */
+.task-card-dragging {
+    opacity: 0.3 !important;
+    border: 2px dashed #4f46e5 !important;
+}
+
+.column-drag-over {
+    background-color: #e2e8f0 !important;
+}
+
+::-webkit-scrollbar {
+    width: 5px;
+    height: 5px;
+}
+::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 10px;
+}
